@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+build_pyinstaller.log
+*.log
+samples/
+.venv/
+.pytest_cache/
+MEMORY.md
+screen_ocr/
+1
